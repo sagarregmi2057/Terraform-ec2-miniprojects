@@ -1,0 +1,11 @@
+terraform init-> it will intialize all the required plugins required for the terraform and download the setup files and folders of terrraform
+
+terraform plan ---> it will tell the what are the things we are going to use like ami id and other things
+
+
+terraform apply -> it will apply the code of the main.tf files and create a resources
+
+but remember terraform plan could give you error if you have not setup aws cli configuration 
+
+
+aws cli configuration->download aws cli configure environment variable  create user , aws credentials, create secret keys and run the aws configure and aws configure list for the listing configure files
